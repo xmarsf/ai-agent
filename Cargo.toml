@@ -1,11 +1,11 @@
 [package]
-name = "ai-bot"
+name = "python"
 version = "0.1.0"
 edition = "2021"
-description = "AI agent bot"
+description = "Python"
 license = "MIT"
 repository = "https://github.com/xmarsf/ai-agent"
-keywords = ["ai", "bot", "agent"]
+keywords = ["python"]
 categories = ["command-line-utilities"]
 
 [dependencies]

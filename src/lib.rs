@@ -1,5 +1,5 @@
 pub fn hello() -> &'static str {
-    "Hello from ai-bot!"
+    "Hello from python!"
 }
 
 #[cfg(test)]
@@ -8,6 +8,6 @@ mod tests {
 
     #[test]
     fn it_works() {
-        assert_eq!(hello(), "Hello from ai-bot!");
+        assert_eq!(hello(), "Hello from python!");
     }
 }
