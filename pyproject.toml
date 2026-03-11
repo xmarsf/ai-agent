@@ -3,13 +3,13 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "404"
+name = "ai-agent"
 version = "0.1.0"
-description = "A Python package by vdx-vn"
+description = "A Python package by xmarsf"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
-authors = [{ name = "vdx-vn" }]
+authors = [{ name = "xmarsf" }]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "License :: OSI Approved :: MIT License",
@@ -22,9 +22,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/vdx-vn/404"
-Repository = "https://github.com/vdx-vn/404"
-Issues = "https://github.com/vdx-vn/404/issues"
+Homepage = "https://github.com/xmarsf/ai-agent"
+Repository = "https://github.com/xmarsf/ai-agent"
+Issues = "https://github.com/xmarsf/ai-agent/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/four_oh_four"]
+packages = ["src/ai_agent"]
