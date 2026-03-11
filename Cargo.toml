@@ -1,11 +1,11 @@
 [package]
-name = "python"
+name = "odoo"
 version = "0.1.0"
 edition = "2021"
-description = "Python"
+description = "Odoo"
 license = "MIT"
 repository = "https://github.com/xmarsf/ai-agent"
-keywords = ["python"]
+keywords = ["odoo"]
 categories = ["command-line-utilities"]
 
 [dependencies]
