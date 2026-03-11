@@ -1,11 +1,11 @@
 [package]
-name = "h2o"
+name = "slow"
 version = "0.1.0"
 edition = "2021"
-description = "H2O"
+description = "Slow"
 license = "MIT"
 repository = "https://github.com/xmarsf/ai-agent"
-keywords = ["h2o"]
+keywords = ["slow"]
 
 
 
