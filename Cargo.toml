@@ -1,0 +1,11 @@
+[package]
+name = "ai-bot"
+version = "0.1.0"
+edition = "2021"
+description = "AI agent bot"
+license = "MIT"
+repository = "https://github.com/xmarsf/ai-agent"
+keywords = ["ai", "bot", "agent"]
+categories = ["command-line-utilities"]
+
+[dependencies]
